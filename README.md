@@ -1,6 +1,6 @@
-# Pocket Power PCB (GBP / GBC / MGBC)
+# Pocket Power Board (GBP / GBC / MGBC)
 
-A custom-designed power management PCB compatible with the **Game Boy Pocket (MGB)**, **Game Boy Color (GBC)**, and **Pocket Color (MGBC)**.  
+A custom-designed power management board compatible with the **Game Boy Pocket (MGB)**, **Game Boy Color (GBC)**, and **Pocket Color (MGBC)**.  
 It integrates 1S LiPo charging, a 5V boost converter, and an active low-voltage supervisor cutoff.
 
 Available in multiple themed editions (**Gengar**, **Bulbasaur**, **Mew**, and **Pikachu**) — the underlying power circuit is identical across all variants.
@@ -19,6 +19,12 @@ Available in multiple themed editions (**Gengar**, **Bulbasaur**, **Mew**, and *
 - **Pocket Color (MGBC by MouseBitLabs)**
 - **PoCo (NatalieTheNerd):** Likely compatible (same MGB form factor), **not yet tested** — feedback from builders is welcome!
 - **Battery:** 1S LiPo battery (tested with a 900 mAh cell)
+
+
+### Recommended 1S LiPo Batteries
+- **Game Boy Pocket / Pocket Color (MGBC):** **102045** LiPo battery (best fit for the shell)
+- **Game Boy Color (GBC):** **103048** LiPo battery (best fit for the shell)
+- **⚠️ Mandatory:** Whichever model you choose, the battery **must have an integrated protection circuit / BMS** (protection board against over-discharge, over-charge, and short circuits). Do **not** use bare/unprotected LiPo cells.
 
 ## What's Included
 - `/Gerbers` — Production-ready Gerber `.zip` files for each edition (`Gengar`, `Bulbasaur`, `Mew`, `Pikachu`)
