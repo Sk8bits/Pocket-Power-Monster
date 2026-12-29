@@ -69,3 +69,7 @@ This is pretty much the minimum setup to do a clean job:
 
 ## License
 Personal, non-commercial DIY use only. You may order PCBs for yourself, but you may **not** sell assembled boards, kits, or redistribute these files commercially without permission.
+
+## ☕ Support
+If you find this project useful or want to support my future Game Boy mods, feel free to buy me a coffee!
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Sk8bits)
