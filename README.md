@@ -1,4 +1,4 @@
-# Pocket Power Board (GBP / GBC / MGBC)
+# Pocket Power Monster (GBP / GBC / MGBC)
 
 A custom-designed power management board compatible with the **Game Boy Pocket (MGB)**, **Game Boy Color (GBC)**, and **Pocket Color (MGBC)**.  
 It integrates 1S LiPo charging, a 5V boost converter, and an active low-voltage supervisor cutoff.
@@ -13,18 +13,17 @@ Available in multiple themed editions (**Gengar**, **Bulbasaur**, **Mew**, and *
 - **Active Low-Voltage Supervisor Cutoff** (cuts power before the battery's internal protection IC trips)
 - **Themed Artwork Editions** with illuminated LED accents
 
-## Compatibility
-- **Game Boy Pocket (MGB)**
-- **Game Boy Color (GBC)**
+## Compatibility & Batteries
+- **⚠️ IPS Screens Only:** This board is designed **exclusively for consoles upgraded with an IPS screen**. It is **not** compatible with original OEM/stock screens.
+- **Game Boy Pocket (MGB)** *(with IPS screen)*
+- **Game Boy Color (GBC)** *(with IPS screen)*
 - **Pocket Color (MGBC by MouseBitLabs)**
-- **PoCo (NatalieTheNerd):** Likely compatible (same MGB form factor), **not yet tested** — feedback from builders is welcome!
-- **Battery:** 1S LiPo battery (tested with a 900 mAh cell)
-
+- **PoCo (NatalieTheNerd):** Same MGB form factor so it *should* fit, though I haven't personally tested it yet. Be the guinea pig and let me know!
 
 ### Recommended 1S LiPo Batteries
-- **Game Boy Pocket / Pocket Color (MGBC):** **102045** LiPo battery (best fit for the shell)
-- **Game Boy Color (GBC):** **103048** LiPo battery (best fit for the shell)
-- **⚠️ Mandatory:** Whichever model you choose, the battery **must have an integrated protection circuit / BMS** (protection board against over-discharge, over-charge, and short circuits). Do **not** use bare/unprotected LiPo cells.
+- **GBP / MGBC:** **102045** (fits nicely without fighting the shell)
+- **GBC:** **103048** (best fit for the GBC shell)
+- **Mandatory:** The battery **must** have an integrated **BMS / protection board**. Do *not* use bare, unprotected LiPo cells unless you really enjoy living dangerously.
 
 ## What's Included
 - `/Gerbers` — Production-ready Gerber `.zip` files for each edition (`Gengar`, `Bulbasaur`, `Mew`, `Pikachu`)
@@ -40,7 +39,7 @@ Available in multiple themed editions (**Gengar**, **Bulbasaur**, **Mew**, and *
 ### Eliminating 12 kHz Audio Whine (Power Save Mode)
 During testing, enabling **Power Save Mode (PSM)** on the boost converter caused an audible **~12 kHz switching whine** in the speaker at light loads.
 
-**Solution:** Tying the boost converter's `SYNC` pin **HIGH** disables Power Save Mode and forces fixed-frequency PWM low-noise operation at **~800 kHz**—well above the audible range. This completely eliminates the 12 kHz whine, especially noticeable with the MGBC's upgraded audio amplifier. *(Oscilloscope captures to be added soon.)*
+**Solution:** Tying the boost converter's `SYNC` pin **HIGH** disables Power Save Mode and forces fixed-frequency PWM low-noise operation at **~800 kHz** well above the audible range. This completely eliminates the 12 kHz whine, especially noticeable with the MGBC's upgraded audio amplifier. *(Oscilloscope captures to be added soon.)*
 
 ### Separate Module: Smart Battery Indicator
 The **Smart Battery Indicator** (Green = OK / Red = Low) is a **separate PCB** designed specifically for the **MGBC**, inspired by **NatalieTheNerd**'s *Safer Charge Battery Indicator* concept and driven via the MGBC's `TL331` output.
@@ -48,13 +47,25 @@ The **Smart Battery Indicator** (Green = OK / Red = Low) is a **separate PCB** d
 ## ⚠️ Disclaimer
 This project is shared **for educational and personal DIY purposes only**.
 
+**Micro-soldering experience is required.** This is not a beginner-friendly project, assembling the board involves fine-pitch SMD components, leadless ICs, and **Lithium-Polymer (LiPo) batteries**, which are very unforgiving if you get sloppy. If you've never done micro-soldering before, practice on cheap SMD kits first.
 - **LiPo Battery Safety:** Working with Lithium-Polymer (LiPo) batteries carries inherent risks (short circuit, overheating, fire). Always double-check polarity, verify for solder bridges with a multimeter before powering on, and never leave charging batteries unattended.
 - **No Warranty:** The author is not responsible for any damage to your console, components, batteries, or property, nor for any personal injury resulting from the assembly or use of this design. **Build and use at your own risk.**
 - **Third-Party Trademarks:** *Game Boy*, *Game Boy Pocket*, *Game Boy Color*, and *Pokémon* are registered trademarks of their respective owners. This is an unofficial, fan-made hardware project.
 
-## Credits & Inspirations
-- **MouseBitLabs** — Huge thanks for the incredible **MGBC** project! The power/charging architecture of this board builds upon their original circuit design.
-- **NatalieTheNerd** — The separate smart battery indicator logic was inspired by her *Safer Charge Battery Indicator* concept, adapted for the MGBC using the `TL331` output.
+## Tools I Use
+This is pretty much the minimum setup to do a clean job:
+- **Hot Plate / Heating Platform:** **MECHANIC Breakthrough IX 5Ultra** (my main tool for soldering the SMD components)
+- **Hot Air Station (optional, nice to have):** **YIHUA 959D-II (700W)** (handy as a backup or for quick touch-ups)
+- **Soldering Station:** **YIHUA 982** (with fine precision tips, used with flux to touch up any light joints on IC pins)
+- **Flux:** **Amtech NC-559** (10 cc, no-clean, halogen-free) don't be stingy with it
+- **Tweezers:** **Anti-static precision tweezers** (ESD-safe)
+- **Multimeter:** For checking solder bridges and voltages *before* plugging in a battery
+
+*(Tip: You can also use a **stencil with solder paste** to make placing and reflowing the SMD parts even cleaner and faster—definitely a nice upgrade if you're building more than one board!)*
+## Attribution & Credits
+- **MouseBitLabs** — For sharing the **MGBC** project, which really struck a chord with me and sparked the desire to create something special (and whose charging circuit serves as the base here).
+- **Pocket Power Monster Design** Inspired by **Froggo**'s *Frogulator* and **JakeMakes**'s custom regulators (*Sparking Mouse* and *Orb Power*).
+- **Smart Battery Indicator (MGBC)** Inspired by **Froggo**'s *Game Boy Color Battery Indicator* and **NatalieTheNerd**'s *Safer Charge Battery Indicator* (adapted for the MGBC's `TL331` output).
 
 ## License
 Personal, non-commercial DIY use only. You may order PCBs for yourself, but you may **not** sell assembled boards, kits, or redistribute these files commercially without permission.
