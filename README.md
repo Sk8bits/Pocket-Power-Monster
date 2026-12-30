@@ -3,7 +3,7 @@
 A custom-designed power management board compatible with the **Game Boy Pocket (MGB)**, **Game Boy Color (GBC)**, and **Pocket Color (MGBC)**.  
 It integrates 1S LiPo charging, a 5V boost converter, and an active low-voltage supervisor cutoff.
 
-Available in multiple themed editions (**Gengar**, **Bulbasaur**, **Mew**, and **Pikachu**) — the underlying power circuit is identical across all variants.
+Available in multiple themed editions (**Gengar**, **Bulbasaur**,...)  the underlying power circuit is identical across all variants.
 
 > **⚠️ Release Status:** Manufacturing files (**Gerbers + BOM**) are provided for personal/DIY builds only. Source CAD/schematic files are not included in this release.
 
@@ -25,9 +25,28 @@ Available in multiple themed editions (**Gengar**, **Bulbasaur**, **Mew**, and *
 - **GBC:** **103048** (best fit for the GBC shell)
 - **Mandatory:** The battery **must** have an integrated **BMS / protection board**. Do *not* use bare, unprotected LiPo cells unless you really enjoy living dangerously.
 
-## What's Included
-- `/Gerbers` — Production-ready Gerber `.zip` files for each edition (`Gengar`, `Bulbasaur`, `Mew`, `Pikachu`)
-- `/BOM` — Shared Bill of Materials (`.csv`)
+## 📦 Bill of Materials (BOM) & Assembly
+
+### Main Board
+- **`BOM/Pocket Power Monster.csv`** 
+
+> **Note on PCBWay Assembly (PCBA):**  
+> If you choose to have your board assembled by PCBWay, check the PCB design you ordered first: **any LED footprint with a cutout/window in the soldermask must be marked as `DNP` (Do Not Populate)** and **hand-soldered upside down (reverse-mount)** so the light shines through the PCB.  
+> *(Depending on the edition, `D2` is either mounted normally on top or reverse-mounted.)*
+
+### 💡 LEDs & Color Customization
+The exact LED references are included in the BOM as a **thin, low-profile 0603 SMD** baseline so the light diffuses cleanly through the PCB.
+
+However, **However, follow your heart and experiment with other LED colors if you feel brave enough!"**
+- **Recommended:** Grab a generic **0603 SMD LED assortment kit** (multiple colors). Flat, thin LEDs from cheap assortment kits actually diffuse **much better** through the PCB than taller name-brand Mouser LEDs.
+- **My favorite swaps:** **Ice Blue** looks great instead of White (especially on the Bulbasaur edition), and **Pink** or **Purple** are awesome choices depending on your shell/PCB theme.
+
+### USB-C DC-In Board
+The USB-C connector and its CC resistors belong to the separate small PCB that replaces the original DC port on the GBP, GBC, and MGBC. Keep them separate when ordering or assembling.
+
+## 🛒 Ordering PCBs
+- **Recommended PCB thickness:** **1.0 mm** strictly recommended for a sleek shell fitment (1.2 mm / 1.6 mm work technically, but look bulky).
+- Order directly via **PCBWay** *(add your PCBWay Shared Project link here — Gerber downloads are disabled to keep the project protected)*.
 
 ## Technical Notes & Validation
 
