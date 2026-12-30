@@ -1,0 +1,13 @@
+Item #,*Designator,*Qty,Manufacturer,*Mfg Part #,Description / Value,*Package/Footprint,Type,Your Instructions / Notes
+1,U1,1,Microchip,MCP73871T-2CCI/ML,Battery Management USB/AC Battery Charger,QFN-20 (4x4mm),SMD,
+2,U2,1,Texas Instruments,TPS3839G33DBZR,Supervisory Circuits Ultra-Lo 150nA Vtg Supervisor,SOT-23-3,SMD,
+3,U3,1,Texas Instruments,TPS61092RSAR,Switching Voltage Regulators 5-V Output 96% Eff Boost Converter,QFN-16 (4x4mm),SMD,
+4,R5,1,Vishay,CRCW06032K49FKEA,Thick Film Resistors - SMD 1/8 Watt 2.49Kohms 1%,603,SMD,
+5,R6,1,Bourns,CR0603-JW-104ELF,Thick Film Resistors - SMD 0603 100KOHMS 5% 1/10WATT,603,SMD,
+6,R7,1,Bourns,CR0603AFX-1002EAS,Thick Film Resistors - SMD 10K OHM 1%,603,SMD,
+7,"R1,R10,R11",3,Bourns,CR0603-FX-2201ELF,Thick Film Resistors - SMD 2.2K 1% 1/10W,603,SMD,
+8,"C1,C2,C3,C4",4,TAIYO YUDEN,EMK107BBJ106MA-T,Multilayer Ceramic Capacitors MLCC 0603 16V X5R 10uF 20%,603,SMD,
+9,L1,1,Eaton,SDCL1V3015-2R2M-R,Power Inductors - SMD 2.2 uH 20%,SMD 3x3mm,SMD,
+10,D1,1,Nexperia,PMEG2010EH-Q,Schottky Diodes & Rectifiers 20V 1A,SOD-123F,SMD,
+11,"D3,D4",2,LITEON,LTST-C191KEKT,Single Color LEDs SMD LED Thin Red 621nm 60mcd,603,DNS,Do Not Populate - Reverse-mounted by hand
+12,D2,1,Broadcom Limited,HSMW-C191-U0000,White LEDs Top Mt InGaN White,603,SMD,Change to DNS if reverse-mounted on this PCB edition
