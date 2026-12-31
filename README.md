@@ -29,9 +29,9 @@ Available in multiple themed editions (**Gengar**, **Bulbasaur**,...)  the under
 
 You can order the **Pocket Power Monster** directly from my PCBWay shared project pages *(Gerber downloads are disabled to keep the project protected)*:
 
-- **Gengar Edition** *(Purple / ENIG)*  [Order on PCBWay](LIEN_GENGAR)
-- **Bulbasaur Edition** *(Green / ENIG)*  [Order on PCBWay](LIEN_BULBASAUR)
-- **USB-C DC-In Board** *(Optional)*  [Order on PCBWay](LIEN_USBC)
+- **Gengar Edition** *(Purple / ENIG)*  [Order on PCBWay]https://www.pcbway.com/project/shareproject/Pocket_Power_Monster_Gengar_Custom_Power_Board_GBP_GBC_MGBC_3aa21a70.html
+- **Bulbasaur Edition** *(Green / ENIG)*  [Order on PCBWay]https://www.pcbway.com/project/shareproject/Pocket_Power_Monster_Bulbasaur_Custom_Power_Board_GBP_GBC_MGBC_dd374085.html
+- **USB-C DC-In Board** *(Optional)*  [Order on PCBWay]https://www.pcbway.com/project/shareproject/Pocket_Power_Monster_Bulbasaur_Custom_Power_Board_GBP_GBC_MGBC_dd374085.html
 
 **General recommended settings (to match the photos):**
 - **PCB Thickness:** **1.0 mm** *(strictly recommended for a sleek fit inside the shell, 1.2 mm / 1.6 mm work technically, but look bulky)*
