@@ -25,6 +25,18 @@ Available in multiple themed editions (**Gengar**, **Bulbasaur**,...)  the under
 - **GBC:** **103048** (best fit for the GBC shell)
 - **Mandatory:** The battery **must** have an integrated **BMS / protection board**. Do *not* use bare, unprotected LiPo cells unless you really enjoy living dangerously.
 
+## 🛒 Ordering PCBs
+
+You can order the **Pocket Power Monster** directly from my PCBWay shared project pages *(Gerber downloads are disabled to keep the project protected)*:
+
+- **Gengar Edition** *(Purple / ENIG)*  [Order on PCBWay](LIEN_GENGAR)
+- **Bulbasaur Edition** *(Green / ENIG)*  [Order on PCBWay](LIEN_BULBASAUR)
+- **USB-C DC-In Board** *(Optional)*  [Order on PCBWay](LIEN_USBC)
+
+**General recommended settings (to match the photos):**
+- **PCB Thickness:** **1.0 mm** *(strictly recommended for a sleek fit inside the shell, 1.2 mm / 1.6 mm work technically, but look bulky)*
+- **Surface Finish:** **ENIG (Immersion Gold)**
+
 ## 📦 Bill of Materials (BOM) & Assembly
 
 ### Main Board
